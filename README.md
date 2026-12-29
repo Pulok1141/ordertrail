@@ -6,7 +6,10 @@ You paste in (or simulate) a customer conversation. OrderTrail reads each messag
 
 Developed by **Mahmudul Hasan Pulok**.
 
-> **Status:** working v0.1.0. The backend, the seller dashboard and the test suite all run. It isn't connected to Facebook Messenger yet; for now you test it with the built-in chat simulator.
+**Live demo:** https://ordertrail-nine.vercel.app  
+**Source code:** https://github.com/Pulok1141/ordertrail
+
+> **Status:** working v0.1.0, live on Vercel. The backend, the seller dashboard and the test suite all run. It isn't connected to Facebook Messenger yet; for now you test it with the built-in chat simulator.
 
 ---
 
