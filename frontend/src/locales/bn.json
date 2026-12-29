@@ -1,0 +1,91 @@
+{
+  "app": {
+    "name": "OrderTrail",
+    "liveMode": "লাইভ মোড",
+    "replayMode": "রিপ্লে মোড",
+    "searchPlaceholder": "অর্ডার, ফোন বা এলাকা খুঁজুন... (Ctrl+K)",
+    "evalBadge": "ইভ্যাল {{score}}%"
+  },
+  "language": {
+    "toggleLabel": "ভাষা পরিবর্তন করুন",
+    "uiLanguage": "ড্যাশবোর্ডের ভাষা",
+    "replyLanguage": "কাস্টমার রিপ্লাইয়ের ভাষা",
+    "banglaNumerals": "বাংলা সংখ্যা দেখান (৳১,৩৬০)",
+    "options": {
+      "en": "English",
+      "bn": "বাংলা",
+      "banglish": "Banglish"
+    }
+  },
+  "inbox": {
+    "title": "ইনবক্স ও ট্রায়াজ",
+    "tabs": {
+      "all": "সবগুলো",
+      "needsReview": "রিভিউ প্রয়োজন",
+      "awaitingOk": "কনফার্ম অপেক্ষায়",
+      "locked": "লকড"
+    },
+    "newOrder": "নতুন অর্ডার শুরু করুন"
+  },
+  "status": {
+    "draft": "ড্রাফট",
+    "needs_review": "রিভিউ প্রয়োজন",
+    "awaiting_confirmation": "\"ok\" এর অপেক্ষায়",
+    "confirmed_locked": "কনফার্মড ও লকড",
+    "post_lock_pending": "লক-পরবর্তী পরিবর্তন",
+    "cancel_requested": "ক্যান্সেল অনুরোধ",
+    "cancelled": "বাতিল"
+  },
+  "chat": {
+    "modeCustomer": "কাস্টমার",
+    "modeSeller": "সেলার",
+    "composerPlaceholder": "রিপ্লাই লিখুন অথবা কাস্টমার মেসেজ টেস্ট করুন...",
+    "send": "পাঠান",
+    "suggestedReplies": "প্রস্তাবিত কুইক রিপ্লাই",
+    "analyzing": "মেসেজ পড়ে অর্ডার বিশ্লেষণ করা হচ্ছে...",
+    "aiQueued": "AI কিউতে আছে — ম্যানুয়াল এডিট চালু রয়েছে",
+    "priceBlocked": "দাম পরিবর্তন ব্লক করা হয়েছে (ডাটাবেজ নির্ধারিত)"
+  },
+  "order": {
+    "items": "আইটেমসমূহ",
+    "addItem": "আইটেম যোগ করুন",
+    "sourceMessage": "উৎস: মেসেজ #{{index}}",
+    "inStockLeft": "{{count}}টি বাকি আছে",
+    "outOfStockWarning": "স্টকে মাত্র {{available}}টি আছে (চাওয়া হয়েছে {{requested}}টি)",
+    "capAndInform": "{{available}}টি সেট করে কাস্টমারকে জানান",
+    "deliveryCustomer": "ডেলিভারি ও কাস্টমার তথ্য",
+    "missingPhone": "ফোন নম্বর দেওয়া হয়নি",
+    "askPhone": "নম্বর চান",
+    "subtotal": "সাবটোটাল",
+    "discount": "ডিসকাউন্ট",
+    "deliveryCharge": "ডেলিভারি চার্জ",
+    "zones": {
+      "dhaka_inside": "ঢাকার ভেতরে",
+      "sub_dhaka": "সাব-ঢাকা",
+      "dhaka_outside": "ঢাকার বাইরে"
+    },
+    "total": "সর্বমোট",
+    "sendVerifiedSummary": "ভেরিফাইড সামারি পাঠান",
+    "approve": "অনুমোদন",
+    "reject": "প্রত্যাখ্যান",
+    "edit": "এডিট",
+    "undo": "আন্ডু",
+    "postLockTitle": "কনফার্মের পর পরিবর্তনের অনুরোধ",
+    "approveAndApply": "অনুমোদন ও আপডেট করুন",
+    "declineAndReply": "বাতিল করে রিপ্লাই দিন",
+    "cancelRequestTitle": "অর্ডার বাতিলের অনুরোধ",
+    "confirmCancel": "বাতিল নিশ্চিত করুন",
+    "keepOrder": "অর্ডার চালু রাখুন"
+  },
+  "replay": {
+    "label": "রিপ্লে",
+    "banner": "মেসেজ #{{index}} এর মুহূর্তের অর্ডার দেখছেন — লাইভ থেকে {{behind}} ধাপ পেছনে",
+    "backToLive": "লাইভে ফিরে যান",
+    "readOnlyHint": "হিস্ট্রি দেখার সময় অর্ডার এডিট করা যাবে না।"
+  },
+  "toast": {
+    "savedAsEval": "অর্ডার আপডেট হয়েছে • ইভ্যাল কেস #{{id}} হিসেবে সেভ হয়েছে",
+    "orderLocked": "ভেরিফাইড সামারির পর অর্ডার কনফার্ম ও লক হয়েছে",
+    "languageSwitched": "ড্যাশবোর্ডের ভাষা বাংলায় পরিবর্তন করা হয়েছে"
+  }
+}

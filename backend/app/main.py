@@ -1,0 +1,48 @@
+from __future__ import annotations
+
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.api.routes import router as api_router
+from app.config import get_settings
+from app.db.session import ensure_db_ready
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    await ensure_db_ready()
+    yield
+
+
+def create_app() -> FastAPI:
+    settings = get_settings()
+    app = FastAPI(
+        title="OrderTrail API",
+        version=settings.app_version,
+        description="Event-sourced Banglish/Bangla/English order ledger for small online shops.",
+        lifespan=lifespan,
+    )
+
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=settings.cors_origin_list,
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+
+    @app.get("/health")
+    async def health() -> dict[str, str]:
+        return {
+            "status": "ok",
+            "version": settings.app_version,
+            "ai_provider": settings.ai_provider,
+        }
+
+    app.include_router(api_router)
+    return app
+
+
+app = create_app()

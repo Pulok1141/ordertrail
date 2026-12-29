@@ -1,0 +1,91 @@
+{
+  "app": {
+    "name": "OrderTrail",
+    "liveMode": "Live Mode",
+    "replayMode": "Replay Mode",
+    "searchPlaceholder": "Search orders, phone, area... (Ctrl+K)",
+    "evalBadge": "Eval {{score}}%"
+  },
+  "language": {
+    "toggleLabel": "Switch language",
+    "uiLanguage": "Dashboard Language",
+    "replyLanguage": "Customer Reply Language",
+    "banglaNumerals": "Use Bangla numerals (৳১,৩৬০)",
+    "options": {
+      "en": "English",
+      "bn": "বাংলা",
+      "banglish": "Banglish"
+    }
+  },
+  "inbox": {
+    "title": "Inbox & Triage",
+    "tabs": {
+      "all": "All",
+      "needsReview": "Needs Review",
+      "awaitingOk": "Awaiting OK",
+      "locked": "Locked"
+    },
+    "newOrder": "Start New Order"
+  },
+  "status": {
+    "draft": "Draft",
+    "needs_review": "Needs Review",
+    "awaiting_confirmation": "Awaiting \"ok\"",
+    "confirmed_locked": "Confirmed & Locked",
+    "post_lock_pending": "Post-Lock Edit",
+    "cancel_requested": "Cancel Requested",
+    "cancelled": "Cancelled"
+  },
+  "chat": {
+    "modeCustomer": "Customer",
+    "modeSeller": "Seller",
+    "composerPlaceholder": "Type reply or simulate customer message...",
+    "send": "Send",
+    "suggestedReplies": "Suggested Quick Replies",
+    "analyzing": "Merging burst & reading intent...",
+    "aiQueued": "AI queued — manual edits active",
+    "priceBlocked": "Price edit blocked (DB enforced)"
+  },
+  "order": {
+    "items": "Items",
+    "addItem": "Add Item",
+    "sourceMessage": "Source: Msg #{{index}}",
+    "inStockLeft": "{{count}} left",
+    "outOfStockWarning": "Only {{available}} available (requested {{requested}})",
+    "capAndInform": "Cap to {{available}} & Inform Customer",
+    "deliveryCustomer": "Delivery & Customer",
+    "missingPhone": "Missing phone number",
+    "askPhone": "Ask Phone",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "deliveryCharge": "Delivery",
+    "zones": {
+      "dhaka_inside": "Dhaka Inside",
+      "sub_dhaka": "Sub-Dhaka",
+      "dhaka_outside": "Outside Dhaka"
+    },
+    "total": "Total",
+    "sendVerifiedSummary": "Send Verified Summary",
+    "approve": "Approve",
+    "reject": "Decline",
+    "edit": "Edit",
+    "undo": "Undo",
+    "postLockTitle": "Post-Lock Change Request",
+    "approveAndApply": "Approve & Apply",
+    "declineAndReply": "Decline & Reply",
+    "cancelRequestTitle": "Cancellation Requested",
+    "confirmCancel": "Confirm Cancel",
+    "keepOrder": "Keep Order"
+  },
+  "replay": {
+    "label": "Replay",
+    "banner": "Viewing snapshot at Message #{{index}} — {{behind}} event(s) behind Live",
+    "backToLive": "Back to Live",
+    "readOnlyHint": "Mutations are locked while inspecting history."
+  },
+  "toast": {
+    "savedAsEval": "Order updated • Saved as Eval Case #{{id}}",
+    "orderLocked": "Order confirmed & locked after verified summary",
+    "languageSwitched": "Dashboard switched to English"
+  }
+}
